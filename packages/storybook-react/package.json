@@ -28,7 +28,7 @@
     "globals": "^15.15.0",
     "storybook": "0.0.0-pr-35050-sha-bd7a5628",
     "typescript": "5.9.3",
-    "vite": "6.2.5"
+    "vite": "6.4.2"
   },
   "eslintConfig": {
     "extends": [
