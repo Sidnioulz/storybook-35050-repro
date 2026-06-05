@@ -1,0 +1,29 @@
+{
+  "name": "@brand/my-react-components",
+  "version": "2026.4.6",
+  "module": "build/main/index.js",
+  "main": "build/main/index.js",
+  "types": "build/main/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build"
+  },
+  "peerDependencies": {
+    "react": ">=16.0.0"
+  },
+  "dependencies": {
+    "@brand/my-button": "workspace:*",
+    "@lit/react": "^1.0.8",
+    "tslib": "^2.4.0",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^14.0.9",
+    "@types/react": "^18.0.25",
+    "babel-loader": "^8.2.5",
+    "terser-webpack-plugin": "^5.2.5",
+    "ts-loader": "^9.2.5",
+    "webpack": "^5.64.4",
+    "webpack-cli": "^4.9.1"
+  }
+}

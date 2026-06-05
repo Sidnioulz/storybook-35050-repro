@@ -1,0 +1,16 @@
+{
+  "name": "@brand/my-button",
+  "version": "2026.4.6",
+  "main": "build/index.js",
+  "module": "build/index.js",
+  "types": "build/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build"
+  },
+  "dependencies": {
+    "lit": "^3.3.1",
+    "tslib": "^2.4.0",
+    "typescript": "5.9.3"
+  }
+}

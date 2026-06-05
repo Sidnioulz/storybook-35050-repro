@@ -1,0 +1,27 @@
+{
+  "name": "@brand/my",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.5"
+  },
+  "scripts": {
+    "storybook:wc": "yarn workspace @brand/my-storybook storybook",
+    "storybook:react": "yarn workspace @brand/my-storybook-react storybook",
+    "storybook:preview": "npx http-server public/",
+    "build:storybook": "yarn build:storybook-wc && yarn build:storybook-react",
+    "build:storybook-react": "yarn --cwd packages/storybook-react build-storybook",
+    "build:storybook-wc": "yarn --cwd packages/storybook build-storybook",
+    "build": "yarn build:ts && yarn build:storybook",
+    "build:ts": "yarn workspaces foreach -Apt --exclude=. run build"
+  },
+  "workspaces": {
+    "packages": [
+      "packages/*"
+    ]
+  },
+  "dependencies": {
+    "@mdx-js/react": "^1.6.22",
+    "typescript": "5.9.3"
+  },
+  "version": "2024.10.6"
+}

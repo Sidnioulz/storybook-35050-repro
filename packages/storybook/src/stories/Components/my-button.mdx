@@ -1,0 +1,30 @@
+import { Meta, Canvas, Controls, Story } from "@storybook/addon-docs/blocks";
+import * as ButtonStories from './my-button.stories';
+
+<Meta of={ButtonStories} />
+
+# Button component
+
+This a basic button component.
+
+## How to use
+
+```js
+import '@brand/my-components/button';
+```
+
+```html
+  <my-button>Button</my-button>
+```
+
+<Canvas of={ButtonStories.Default} />
+
+### Variants
+<Canvas of={ButtonStories.Variants} />
+
+### Disabled
+<Canvas of={ButtonStories.Disabled} />
+
+### Playground
+<Canvas of={ButtonStories.Playground} />
+<Controls of={ButtonStories.Playground} />

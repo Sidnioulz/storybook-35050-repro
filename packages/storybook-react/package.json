@@ -1,0 +1,38 @@
+{
+  "name": "@brand/my-storybook-react",
+  "private": true,
+  "version": "2026.4.6",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "storybook": "storybook dev --no-open -p 6007",
+    "build-storybook": "storybook build -c .storybook -o ../../public/storybook-react"
+  },
+  "dependencies": {
+    "@brand/my-button": "workspace:*",
+    "@brand/my-react-components": "workspace:*",
+    "react": "19.0.1",
+    "react-dom": "19.0.1"
+  },
+  "devDependencies": {
+    "@lit/react": "^1.0.8",
+    "@storybook/addon-docs": "0.0.0-pr-35050-sha-bd7a5628",
+    "@storybook/addon-onboarding": "0.0.0-pr-35050-sha-bd7a5628",
+    "@storybook/addon-themes": "0.0.0-pr-35050-sha-bd7a5628",
+    "@storybook/react-vite": "0.0.0-pr-35050-sha-bd7a5628",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "globals": "^15.15.0",
+    "storybook": "0.0.0-pr-35050-sha-bd7a5628",
+    "typescript": "5.9.3",
+    "vite": "6.2.5"
+  },
+  "eslintConfig": {
+    "extends": [
+      "plugin:storybook/recommended"
+    ]
+  }
+}

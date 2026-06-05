@@ -1,0 +1,26 @@
+{
+  "name": "@brand/my-storybook",
+  "version": "2026.4.6",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "storybook": "storybook dev --no-open -p 6006",
+    "build-storybook": "storybook build -c .storybook -o ../../public/storybook-wc"
+  },
+  "dependencies": {
+    "@brand/my-button": "workspace:*",
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "0.0.0-pr-35050-sha-bd7a5628",
+    "@storybook/addon-themes": "0.0.0-pr-35050-sha-bd7a5628",
+    "@storybook/web-components-vite": "0.0.0-pr-35050-sha-bd7a5628",
+    "storybook": "0.0.0-pr-35050-sha-bd7a5628",
+    "typescript": "5.9.3",
+    "vite": "6.2.5",
+    "vite-plugin-node-polyfills": "^0.25.0"
+  }
+}
